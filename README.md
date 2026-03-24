@@ -55,6 +55,12 @@ were involved. Details in [docs/POWER.md](docs/POWER.md).
 
 ---
 
+## Related
+
+Gateway: [esp32-ble-mqtt-gateway](https://github.com/dertobias/esp32-ble-mqtt-gateway)
+
+---
+
 ## License
 
 MIT

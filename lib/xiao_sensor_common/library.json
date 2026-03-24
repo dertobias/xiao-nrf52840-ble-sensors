@@ -1,0 +1,8 @@
+{
+    "name": "xiao_sensor_common",
+    "version": "1.0.0",
+    "description": "Shared utilities for XIAO nRF52840 BLE sensor nodes",
+    "frameworks": [
+        "arduino"
+    ]
+}
